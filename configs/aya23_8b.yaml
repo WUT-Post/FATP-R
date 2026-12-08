@@ -1,1 +1,19 @@
-
+model: CohereForAI/aya-23-8B
+languages: [ur, bn, ta, fa, ps, kk]
+learning_rate: 0.00002
+micro_batch: 1
+grad_accum: 8
+epochs: 3
+max_length: 256
+max_prompt: 2048
+beam_size: 5
+top_k: 5
+lambda_u: 0.5
+weights: [1, 1, 1, 1]
+lambda_risk: 1.0
+lambda_plan: 1.0
+lambda_verify: 1.0
+seed: 42
+train_file: data/aya23_8b_retrieved.jsonl
+memory_file: plans/memory.jsonl
+output: checkpoints/aya23_8b
